@@ -1,6 +1,13 @@
 // 周报清单 — 由 make_pages.py 自动生成，请勿手改
 const REPORTS = [
   {
+    "date": "2026-11-30",
+    "file": "report_2026-11-30.html",
+    "count": 8,
+    "news": 8,
+    "highlight": "本期新入册 8 个：RCR 负责任采矿、Fashion and Textiles AI 纺织、WM 医废、CEJ×3、SPT×2；主题扫描新命中纺织染色环境刊 Dyes and P…"
+  },
+  {
     "date": "2026-11-23",
     "file": "report_2026-11-23.html",
     "count": 7,
