@@ -1,6 +1,13 @@
 // 周报清单 — 由 make_pages.py 自动生成，请勿手改
 const REPORTS = [
   {
+    "date": "2026-12-07",
+    "file": "report_2026-12-07.html",
+    "count": 8,
+    "news": 8,
+    "highlight": "本期新发现 8 个：RCR 国防供应链 LCA、SPC 城市净零转型（12-15 截止）、CEJ×2、SPT×3、AUTEX 智能农业纺织（该刊入册后首次命中）；主题扫描本期无清单…"
+  },
+  {
     "date": "2026-11-30",
     "file": "report_2026-11-30.html",
     "count": 8,
