@@ -1,6 +1,13 @@
 // 周报清单 — 由 make_pages.py 自动生成，请勿手改
 const REPORTS = [
   {
+    "date": "2026-12-14",
+    "file": "report_2026-12-14.html",
+    "count": 4,
+    "news": 4,
+    "highlight": "本期新发现 4 个：ESPR 海岸可持续、RCR 北欧循环经济、SPT 循环资源回收、CEJ 电化学工程；F&T AI 专刊截止延长至 2027-06-30；主题扫描新增 2 条清…"
+  },
+  {
     "date": "2026-12-07",
     "file": "report_2026-12-07.html",
     "count": 8,
