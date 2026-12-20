@@ -1,6 +1,13 @@
 // 周报清单 — 由 make_pages.py 自动生成，请勿手改
 const REPORTS = [
   {
+    "date": "2026-12-21",
+    "file": "report_2026-12-21.html",
+    "count": 4,
+    "news": 4,
+    "highlight": "本期新发现 4 个：IJLCA 新增 S-LCA、GLAM 两个开放合集，SPT MELPRO 会议专刊与 ESPR 化学循环经济专刊；WM 示范工程专刊截稿延长至 2027-03…"
+  },
+  {
     "date": "2026-12-14",
     "file": "report_2026-12-14.html",
     "count": 4,
